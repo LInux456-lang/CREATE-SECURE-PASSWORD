@@ -1,2 +1,89 @@
-# CREATE-SECURE-PASSWORD
-A secure, cryptographically strong 9-character password generator built in Python using the secrets module.
+#  Secure Password Generator
+
+A simple Python program that generates secure random passwords using Python's built-in `secrets` module.
+
+## Features
+
+- Generates cryptographically secure passwords.
+- Uses uppercase and lowercase letters.
+- Includes numbers.
+- Includes punctuation symbols.
+- Easy to modify the password length.
+
+## Requirements
+
+- Python 3.6 or newer
+
+## Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/YOUR_USERNAME/secure-password-generator.git
+```
+
+2. Enter the project folder:
+
+```bash
+cd secure-password-generator
+```
+
+## Usage
+
+Run the script with:
+
+```bash
+python password_generator.py
+```
+
+The program will output something similar to:
+
+```text
+------CREATING SECURE PASSWORD------
+------------------------------------
+
+Your password is: qR9!dX@2L
+```
+
+## Configuration
+
+To change the password length, edit this line in the code:
+
+```python
+length = 9
+```
+
+For example:
+
+```python
+length = 16
+```
+
+## How it works
+
+The program creates a character pool containing:
+
+- Uppercase letters (`A-Z`)
+- Lowercase letters (`a-z`)
+- Numbers (`0-9`)
+- Symbols (`!"#$%&'()*+,-./:;<=>?@[\\]^_\`{|}~`)
+
+It then uses Python's `secrets.choice()` to securely select random characters from this pool.
+
+Unlike the `random` module, `secrets` is designed for generating passwords and other security-sensitive data.
+
+## Project Structure
+
+```
+.
+├── password_generator.py
+└── README.md
+```
+
+## License
+
+This project is licensed under the MIT License.
+
+## Author
+
+Created by **YOUR_USERNAME**
