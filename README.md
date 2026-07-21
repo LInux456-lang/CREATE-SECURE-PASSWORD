@@ -19,13 +19,13 @@ A simple Python program that generates secure random passwords using Python's bu
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/secure-password-generator.git
+git clone https://github.com/LInux456-lang/CREATE-SECURE-PASSWORD.git
 ```
 
 2. Enter the project folder:
 
 ```bash
-cd secure-password-generator
+cd CREATE-SECURE-PASSWORD
 ```
 
 ## Usage
@@ -42,7 +42,7 @@ The program will output something similar to:
 ------CREATING SECURE PASSWORD------
 ------------------------------------
 
-Your password is: qR9!dX@2L
+Your password is: *******************
 ```
 
 ## Configuration
@@ -58,6 +58,8 @@ For example:
 ```python
 length = 16
 ```
+
+#The default is 20 characters.
 
 ## How it works
 
@@ -86,4 +88,4 @@ This project is licensed under the MIT License.
 
 ## Author
 
-Created by **YOUR_USERNAME**
+Created by **Llinux456-lang**
